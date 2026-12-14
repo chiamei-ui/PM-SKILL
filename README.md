@@ -13,6 +13,7 @@
 | 工程回覆技術困難，自己又得重新想完整方案 | 整理要工程提供的限制證據、可行選項、時間與風險，讓 PM 有依據取捨 |
 | 合理的跨部門協作變成拜託人情，交付反覆重講 | 產出有輸出、期限、驗收與備案的交接草稿，沿用團隊約定 |
 | 小卡點一路擴成組織或系統改革 | 先解鎖眼前工作，把後續議題分開，控制本次範圍 |
+| 用 AI 很快生出很多版本，卻越改越累、對不完，錯了也看不出來 | 產出前先確認關鍵問題、自己的看法與驗收條件，缺哪項先補哪項 |
 | KPI 看起來漂亮，卻不知道怎麼量測；日期排好了卻沒人確認 | 查基準值、定義與資料來源，標示假設與待確認估時，顯示範圍取捨 |
 
 ## 使用方式
@@ -98,6 +99,7 @@ Skill 不取代專業 PM、工程可行性評估或主管授權。它也不會�
 - [SKILL.md](skills/project-kickoff-planner/SKILL.md)：Agent 的核心分析與行動規則。
 - [協作規則](skills/project-kickoff-planner/references/coordination.md)：啟動、交接、卡關與變更。
 - [目標與時程](skills/project-kickoff-planner/references/outcomes.md)：KPI、估時與取捨。
+- [先後檢查](skills/project-kickoff-planner/references/sequence.md)：生成前先確認問題、看法與驗收條件。
 - [設計依據](docs/design-rationale.md)：從復盤內化的做法與適用界線。
 
 這是可迭代的 Skill 初版，GitHub 儲存庫已公開。請勿提交內部敏感資料。
